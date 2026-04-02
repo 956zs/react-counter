@@ -1,0 +1,19 @@
+{
+  "name": "react-counter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node src/register.js",
+    "check": "node --check src/index.js && node --check src/register.js && node --check src/command.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "discord.js": "^14.26.0",
+    "dotenv": "^17.4.0"
+  }
+}
